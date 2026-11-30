@@ -1,7 +1,7 @@
 NEXUS SETUP COMMANDS : (copy paste these commands one by one)
 
 
-yum install java-17-amazon-corretto -y
+yum install java-21-amazon-corretto fontconfig -y
 
 cd /opt
 
